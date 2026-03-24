@@ -1,0 +1,68 @@
+<template>
+
+    <lightning-card title="Contract Service Scheduler">
+    
+    <div class="slds-p-around_medium">
+    
+    <lightning-combobox
+    label="Contract"
+    value={contractId}
+    options={contractOptions}
+    onchange={handleContract}>
+    </lightning-combobox>
+    
+    <lightning-combobox
+    label="Frequency"
+    value={frequency}
+    options={frequencyOptions}
+    onchange={handleFrequency}>
+    </lightning-combobox>
+    
+    <lightning-input
+    type="number"
+    label="Day / Date"
+    value={serviceDate}
+    onchange={handleDate}>
+    </lightning-input>
+    
+    <lightning-combobox
+    label="Work Type"
+    value={workTypeId}
+    options={workTypeOptions}
+    onchange={handleWorkType}>
+    </lightning-combobox>
+    
+    <lightning-combobox
+    label="Service Resource"
+    value={serviceResourceId}
+    options={serviceResourceOptions}
+    onchange={handleServiceResource}>
+    </lightning-combobox>
+    
+    <lightning-input
+    type="datetime"
+    label="Schedule Start Time"
+    value={scheduleStart}
+    onchange={handleStart}>
+    </lightning-input>
+    
+    <lightning-input
+    type="datetime"
+    label="Schedule End Time"
+    value={scheduleEnd}
+    onchange={handleEnd}>
+    </lightning-input>
+    
+    <br/>
+    
+    <lightning-button
+    label="Save Configuration"
+    variant="brand"
+    onclick={saveConfig}>
+    </lightning-button>
+    
+    </div>
+    
+    </lightning-card>
+    
+    </template>
